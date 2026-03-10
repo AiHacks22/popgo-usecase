@@ -1,0 +1,26 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#E1EAF0"/>
+  <rect x="60" y="60" width="1080" height="600" rx="36" fill="#F8FBFD" stroke="#C9D8E2" stroke-width="2"/>
+  <g opacity="0.55" stroke="#A9BECD">
+    <path d="M220 176H980"/>
+    <path d="M220 276H980"/>
+    <path d="M220 376H980"/>
+    <path d="M220 476H980"/>
+    <path d="M220 576H980"/>
+    <path d="M260 136V616"/>
+    <path d="M460 136V616"/>
+    <path d="M660 136V616"/>
+    <path d="M860 136V616"/>
+  </g>
+  <circle cx="260" cy="176" r="20" fill="#173B59"/>
+  <circle cx="660" cy="276" r="20" fill="#B46143"/>
+  <circle cx="460" cy="476" r="20" fill="#557267"/>
+  <circle cx="860" cy="376" r="20" fill="#173B59"/>
+  <circle cx="860" cy="576" r="20" fill="#B46143"/>
+  <path d="M260 176L660 276L860 376L860 576" stroke="#173B59" stroke-width="6" stroke-linecap="round"/>
+  <path d="M660 276L460 476L860 576" stroke="#B46143" stroke-width="6" stroke-linecap="round"/>
+  <text x="112" y="162" fill="#173B59" font-size="34" font-family="Georgia, serif">POPGO</text>
+  <text x="112" y="226" fill="#173B59" font-size="96" font-family="Georgia, serif" font-weight="700">AGENT</text>
+  <text x="112" y="318" fill="#173B59" font-size="96" font-family="Georgia, serif" font-weight="700">SYSTEM</text>
+  <text x="112" y="578" fill="#5A6772" font-size="28" font-family="Helvetica, Arial, sans-serif">roles / review / decision / execution</text>
+</svg>

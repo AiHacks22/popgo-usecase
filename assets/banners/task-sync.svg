@@ -1,0 +1,14 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#DEE8EE"/>
+  <rect x="78" y="90" width="1044" height="540" rx="34" fill="#FBFDFE" stroke="#CBD9E2" stroke-width="2"/>
+  <rect x="152" y="182" width="298" height="236" rx="28" fill="#173B59"/>
+  <rect x="750" y="182" width="298" height="236" rx="28" fill="#F9FBFD" stroke="#CBD9E2" stroke-width="2"/>
+  <path d="M498 300H710" stroke="#173B59" stroke-width="10" stroke-linecap="round"/>
+  <path d="M662 248L714 300L662 352" stroke="#173B59" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M710 364H498" stroke="#B46143" stroke-width="10" stroke-linecap="round"/>
+  <path d="M546 312L494 364L546 416" stroke="#B46143" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="118" y="172" fill="#173B59" font-size="34" font-family="Helvetica, Arial, sans-serif" font-weight="700">SYNC ENGINE</text>
+  <text x="136" y="306" fill="#FFF8F0" font-size="72" font-family="Georgia, serif" font-weight="700">Notion</text>
+  <text x="822" y="306" fill="#173B59" font-size="72" font-family="Georgia, serif" font-weight="700">Tasks</text>
+  <text x="118" y="544" fill="#5A6772" font-size="28" font-family="Helvetica, Arial, sans-serif">backfill / diff sync / done / due date</text>
+</svg>

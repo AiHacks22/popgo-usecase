@@ -1,0 +1,16 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#F2E8DE"/>
+  <path d="M0 570C135 470 289 418 454 414C646 409 789 486 927 524C1031 552 1120 550 1200 522V720H0V570Z" fill="#E5D5C5"/>
+  <path d="M0 630C166 564 312 540 462 551C627 563 780 650 949 648C1049 648 1130 628 1200 600V720H0V630Z" fill="#D9C1AF"/>
+  <rect x="82" y="88" width="1036" height="544" rx="32" fill="#FFFDF9" stroke="#D9C8B9" stroke-width="2"/>
+  <text x="116" y="182" fill="#B46143" font-size="34" font-family="Helvetica, Arial, sans-serif" font-weight="700">CONTENT AUTOMATION</text>
+  <text x="116" y="302" fill="#173B59" font-size="146" font-family="Georgia, serif" font-weight="700">WRITE</text>
+  <text x="116" y="436" fill="#173B59" font-size="146" font-family="Georgia, serif" font-weight="700">SHIP</text>
+  <rect x="758" y="178" width="264" height="72" rx="36" fill="#173B59"/>
+  <rect x="758" y="284" width="300" height="72" rx="36" fill="#B46143"/>
+  <rect x="758" y="390" width="226" height="72" rx="36" fill="#557267"/>
+  <text x="788" y="224" fill="#FFF8F0" font-size="28" font-family="Helvetica, Arial, sans-serif">Research</text>
+  <text x="788" y="330" fill="#FFF8F0" font-size="28" font-family="Helvetica, Arial, sans-serif">Draft</text>
+  <text x="788" y="436" fill="#FFF8F0" font-size="28" font-family="Helvetica, Arial, sans-serif">Publish</text>
+  <text x="116" y="566" fill="#5A6772" font-size="28" font-family="Helvetica, Arial, sans-serif">article / LP / proposal / report</text>
+</svg>

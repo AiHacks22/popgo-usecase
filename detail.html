@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>POPGO ユースケース詳細</title>
+    <meta
+      name="description"
+      content="POPGOのユースケース詳細ページ。現在はプレースホルダーとして概要とタグを表示します。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=Zen+Old+Mincho:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=20260309f" />
+    <script src="./data/usecases.inline.js?v=20260308m" defer></script>
+    <script src="./app.js?v=20260309f" defer></script>
+  </head>
+  <body data-page="detail">
+    <div class="page-shell detail-shell">
+      <header class="site-header panel">
+        <a class="site-brand" href="./index.html">POPGO AI Library</a>
+        <nav class="page-tabs" aria-label="ページ切り替え">
+          <a class="page-tab is-active" href="./index.html">ユースケース</a>
+          <a class="page-tab" href="./tools.html">活用ツール</a>
+        </nav>
+      </header>
+
+      <a class="back-link" href="./index.html">一覧へ戻る</a>
+
+      <main id="detail-root" class="detail-root" aria-live="polite">
+        <section class="panel detail-loading">
+          <p class="section-label">Loading</p>
+          <h1>ユースケースを読み込んでいます。</h1>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

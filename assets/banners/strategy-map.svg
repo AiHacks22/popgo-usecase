@@ -1,0 +1,16 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#E8E0D3"/>
+  <rect x="70" y="70" width="1060" height="580" rx="36" fill="#FBF8F1" stroke="#D4C8B8" stroke-width="2"/>
+  <path d="M166 552C214 460 322 376 454 336C598 292 712 258 804 186C852 148 910 132 970 136" stroke="#173B59" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="166" cy="552" r="18" fill="#173B59"/>
+  <circle cx="454" cy="336" r="18" fill="#B46143"/>
+  <circle cx="804" cy="186" r="18" fill="#557267"/>
+  <circle cx="970" cy="136" r="18" fill="#173B59"/>
+  <text x="118" y="192" fill="#173B59" font-size="34" font-family="Helvetica, Arial, sans-serif" font-weight="700">STRATEGY AUTOMATION</text>
+  <text x="118" y="306" fill="#173B59" font-size="132" font-family="Georgia, serif" font-weight="700">MAP</text>
+  <text x="118" y="420" fill="#173B59" font-size="132" font-family="Georgia, serif" font-weight="700">DECIDE</text>
+  <rect x="766" y="414" width="260" height="56" rx="28" fill="#173B59"/>
+  <rect x="826" y="490" width="200" height="56" rx="28" fill="#B46143"/>
+  <text x="804" y="449" fill="#FFF8F0" font-size="24" font-family="Helvetica, Arial, sans-serif">Analysis</text>
+  <text x="866" y="525" fill="#FFF8F0" font-size="24" font-family="Helvetica, Arial, sans-serif">Roadmap</text>
+</svg>
