@@ -4,68 +4,139 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>POPGO ユースケース一覧</title>
-  <meta name="description" content="POPGOのAI活用ユースケース一覧。業務、フロー、活用ツールで絞り込みながら一覧カードで閲覧できます。" />
+  <title>POPGO AI伴走事例ライブラリ</title>
+  <link rel="icon" href="data:," />
+  <meta name="description" content="POPGOのAI伴走顧問が設計・実装してきたユースケースを一覧化。提案の叩き台にも、社内の共通言語づくりにも使える事例ライブラリです。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=Zen+Old+Mincho:wght@500;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20260309f" />
-  <script src="./data/usecases.inline.js?v=20260308l" defer></script>
-  <script src="./app.js?v=20260309f" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20260312w" />
+  <script src="./data/usecases.inline.js?v=20260312w" defer></script>
+  <script src="./data/tools.inline.js?v=20260312w" defer></script>
+  <script src="./app.js?v=20260312w" defer></script>
 </head>
 
 <body data-page="index">
   <div class="page-shell">
     <header class="site-header panel">
-      <a class="site-brand" href="./index.html">POPGO AI Library</a>
-      <nav class="page-tabs" aria-label="ページ切り替え">
-        <a class="page-tab is-active" href="./index.html">ユースケース</a>
-        <a class="page-tab" href="./tools.html">活用ツール</a>
-      </nav>
+      <a class="site-brand" href="./index.html">POPGO AIライブラリ</a>
+      <div class="site-header-actions">
+        <nav class="page-tabs" aria-label="ページ切り替え">
+          <a class="page-tab is-active" href="./index.html">ユースケース</a>
+          <a class="page-tab" href="./tools.html">活用ツール</a>
+        </nav>
+        <button class="admin-toggle" id="admin-toggle" type="button" aria-pressed="false">管理者</button>
+      </div>
     </header>
 
-    <section class="hero hero-two-col panel">
+    <section class="hero hero-two-col hero-index panel">
       <div class="hero-left">
-        <p class="eyebrow">POPGO AI Use Case Library</p>
-        <h1>貴社の業務に<br>AIを組み込む、<br>実例から始める。</h1>
-        <p class="hero-summary">実際にPOPGOが構築・運用してきたAIユースケースを、業務別・ツール別で整理したライブラリ。AI伴走顧問への相談を、具体的な実例から始められます。</p>
+        <h1>現場で使える、<br>生きたAI活用。</h1>
+        <p class="hero-summary">POPGOが設計・実装してきたAIユースケースと活用ツールをまとめたライブラリです。提案の叩き台にも、社内の共通言語づくりにも使えます。</p>
         <div class="hero-actions">
-          <a class="ghost-link" href="#filters">タグで絞り込む</a>
-          <a class="ghost-link" href="#cards">ユースケースを見る</a>
+          <a class="ghost-link" href="#featured-usecases">代表事例を見る</a>
+          <a class="ghost-link" href="#filters">全件から探す</a>
         </div>
       </div>
       <div class="hero-right">
+        <div class="hero-tech-badge">
+          <span class="tech-badge-dot"></span>
+          <span>Challenge Friendly AI Advisory</span>
+        </div>
         <div class="hero-stats">
           <div class="hero-stat-item">
-            <span class="hero-stat-number">42</span>
-            <span class="hero-stat-label">ユースケース</span>
+            <span class="hero-stat-number" data-stat="usecases-count">-</span>
+            <span class="hero-stat-label">実例ユースケース</span>
           </div>
           <div class="hero-stat-item">
-            <span class="hero-stat-number">14</span>
-            <span class="hero-stat-label">対応ツール</span>
+            <span class="hero-stat-number" data-stat="tools-count">-</span>
+            <span class="hero-stat-label">活用ツール</span>
           </div>
           <div class="hero-stat-item">
-            <span class="hero-stat-number">6</span>
+            <span class="hero-stat-number" data-stat="business-count">-</span>
             <span class="hero-stat-label">業務カテゴリ</span>
           </div>
         </div>
-        <div class="hero-tech-badge">
-          <span class="tech-badge-dot"></span>
-          <span>AI Consulting by POPGO</span>
-        </div>
       </div>
+    </section>
+
+    <section class="panel mission-band">
+      <div class="section-intro">
+        <p class="section-label">POPGOのスタンス</p>
+        <h2>まず小さく始めて、続く運用にする。</h2>
+        <p class="section-summary">
+          POPGOのAI伴走顧問は、AIを難しいものとして押しつけません。まず動ける単位まで砕き、通知・管理・更新まで含めて、現場で続く導線を一緒につくります。</p>
+      </div>
+      <div class="principle-grid">
+        <article class="principle-card">
+          <h3>まずハードルを下げる</h3>
+          <p>いきなり大きく変えません。1業務、1導線、1人から始めて、実際に回る形を先につくります。</p>
+        </article>
+        <article class="principle-card">
+          <h3>現場で続く運用を作る</h3>
+          <p>AIの回答だけで終わらせず、通知先、管理先、更新ルールまで含めて定着しやすい運用へ落とし込みます。</p>
+        </article>
+        <article class="principle-card">
+          <h3>人の判断を残す</h3>
+          <p>例外判断や優先順位づけは人が持ち、AIには前処理、下書き、集約、通知を任せる設計を基本にします。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel feature-section" id="featured-usecases">
+      <div class="section-intro">
+        <p class="section-label">代表事例</p>
+        <h2>POPGOがまず見せる、3つの型。</h2>
+        <p class="section-summary">伴走のイメージが伝わりやすい、代表的なユースケースです。経営、社内業務、提案づくりなど、相談の起点になりやすい型から並べています。</p>
+      </div>
+      <div class="featured-grid">
+        <a class="featured-card" href="./detail.html?id=ai-secretary-slack-bot">
+          <p class="featured-card-label">経営 / 社内業務</p>
+          <h3>AI秘書構築</h3>
+          <p>重要な情報だけを拾い、次に何をすべきかまで返す。判断を軽くする伴走型の定番事例です。</p>
+          <div class="featured-card-tags">
+            <span>通知</span>
+            <span>要約</span>
+            <span>伴走運用</span>
+          </div>
+          <span class="featured-card-link">事例を見る</span>
+        </a>
+        <a class="featured-card" href="./detail.html?id=notion-google-tasks-sync">
+          <p class="featured-card-label">社内業務 / 開発</p>
+          <h3>Notion × Google Tasks 双方向同期</h3>
+          <p>散らばったタスク管理をつなぎ直し、運用のズレを減らす。地味だけれど効く、現場改善の代表格です。</p>
+          <div class="featured-card-tags">
+            <span>同期</span>
+            <span>運用定着</span>
+            <span>社内改善</span>
+          </div>
+          <span class="featured-card-link">事例を見る</span>
+        </a>
+        <a class="featured-card" href="./detail.html?id=proposal-document-production">
+          <p class="featured-card-label">営業 / 提案</p>
+          <h3>資料作成・提案書の叩き台生成</h3>
+          <p>論点整理から初稿までをAIに寄せ、人はレビューと仕上げに集中する。提案現場の初速を上げます。</p>
+          <div class="featured-card-tags">
+            <span>提案叩き台</span>
+            <span>レビュー集中</span>
+            <span>営業初速</span>
+          </div>
+          <span class="featured-card-link">事例を見る</span>
+        </a>
+      </div>
+      <p class="site-note">提案では「どこまで伴走するか」の説明に。社内では「どこから軽くするか」を整理する起点に使えるページを目指しています。</p>
     </section>
 
     <section class="panel control-surface" id="filters">
       <div class="control-intro">
         <div>
-          <p class="section-label">Find Use Cases</p>
-          <h2>検索とタグで、刺さる事例だけを残す。</h2>
+          <p class="section-label">全ユースケースを探す</p>
+          <h2>業務、フロー、ツールから、今近い事例を絞り込む。</h2>
         </div>
         <div class="control-actions">
-          <button class="ghost-button" id="open-tag-manager" type="button">
+          <button class="ghost-button" id="open-tag-manager" type="button" hidden>
             既存タグを編集
           </button>
           <button class="text-button" id="clear-all" type="button">
@@ -91,7 +162,7 @@
       <div class="cards-grid" id="usecase-grid" aria-live="polite"></div>
 
       <section class="panel empty-state" id="empty-state" hidden>
-        <p class="section-label">No Match</p>
+        <p class="section-label">該当なし</p>
         <h2>該当ユースケースが見つかりません。</h2>
         <p>
           検索語を短くするか、タグをいくつか外してください。
@@ -102,7 +173,7 @@
       </section>
 
       <section class="panel loading-state" id="error-state" hidden>
-        <p class="section-label">Load Error</p>
+        <p class="section-label">読込エラー</p>
         <h2>一覧データの読み込みに失敗しました。</h2>
         <p>
           `data/usecases.json` または `data/usecases.inline.js` を確認してください。

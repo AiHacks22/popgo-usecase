@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="1480" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#dfe9ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <filter id="orbBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1288" cy="156" r="208" fill="#c8d6ff" opacity="0.58" filter="url(#orbBlur)"/>
+  <circle cx="286" cy="734" r="178" fill="#ffffff" opacity="0.82" filter="url(#orbBlur)"/>
+  <rect x="112" y="106" width="1376" height="688" rx="48" fill="#FFFFFF" fill-opacity="0.74" stroke="#FFFFFF" stroke-opacity="0.72"/>
+  <g filter="url(#shadow)">
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgZmlsbD0ibm9uZSI+PGcgY2xpcC1wYXRoPSJ1cmwoI2EpIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMiIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9IiMwM0YiIGNsaXAtcGF0aD0idXJsKCNiKSI+PHBhdGggZD0iTTIzLjE0NiAyMi42M2MyLjU5IDAgMy41NDYtMS41ODggMy41NDYtMy41NDdzLS45NTYtMy41NDgtMy41NDYtMy41NDgtMy41NDYgMS41ODctMy41NDYgMy41NDZjMCAxLjk2Ljk1OCAzLjU0NyAzLjU0NiAzLjU0N3YuMDAxWiIvPjxwYXRoIGQ9Ik0zNS41NiAyMy4zODl2Mi4yOGgtNS44Mjd2NS4wNjhoNS44Mjd2MTIuNjY3aC05LjYyN1YyNS42NjhIMTMuMjY3djUuMDY3aDcuMDk0djEyLjY2N0gxMnY1LjA2OGgzOHYtNS4wNjhoLTguODY3VjMwLjczNUg1MHYtNS4wNjdoLTguODY3VjIwLjZINTB2LTUuMDY2aC02LjU4N2MtNC4zMyAwLTcuODUzIDMuNTIzLTcuODUzIDcuODU0WiIvPjwvZz48L2c+PGRlZnM+PGNsaXBQYXRoIGlkPSJhIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMCAwaDY0djY0SDB6Ii8+PC9jbGlwUGF0aD48Y2xpcFBhdGggaWQ9ImIiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xMiAxNS41MzVoMzh2MzIuOTMzSDEyeiIvPjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==" x="660" y="176" width="280" height="280" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <text x="800" y="708" fill="#173569" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="124" font-weight="700" letter-spacing="-1.5" text-anchor="middle">Dify</text>
+  
+</svg>

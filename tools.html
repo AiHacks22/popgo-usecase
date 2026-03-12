@@ -1,125 +1,183 @@
 <!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <title>POPGO 活用ツール一覧</title>
-    <meta
-      name="description"
-      content="POPGOが活用するAIツール一覧。用途、強み、向いている場面から選べます。"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=Zen+Old+Mincho:wght@500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css?v=20260309f" />
-    <script src="./data/tools.inline.js?v=20260308l" defer></script>
-    <script src="./app.js?v=20260309f" defer></script>
-  </head>
-  <body data-page="tools">
-    <div class="page-shell">
-      <header class="site-header panel">
-        <a class="site-brand" href="./index.html">POPGO AI Library</a>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>POPGO AI活用ツールライブラリ</title>
+  <link rel="icon" href="data:," />
+  <meta name="description" content="POPGOが実務で使うAIツールを、役割・得意なこと・組み合わせで比較できるライブラリ。提案時にも社内選定にも使えます。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=Zen+Old+Mincho:wght@500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20260312w" />
+  <script src="./data/usecases.inline.js?v=20260312w" defer></script>
+  <script src="./data/tools.inline.js?v=20260312w" defer></script>
+  <script src="./app.js?v=20260312w" defer></script>
+</head>
+
+<body data-page="tools">
+  <div class="page-shell">
+    <header class="site-header panel">
+      <a class="site-brand" href="./index.html">POPGO AIライブラリ</a>
+      <div class="site-header-actions">
         <nav class="page-tabs" aria-label="ページ切り替え">
           <a class="page-tab" href="./index.html">ユースケース</a>
           <a class="page-tab is-active" href="./tools.html">活用ツール</a>
         </nav>
-      </header>
+        <button class="admin-toggle" id="admin-toggle" type="button" aria-pressed="false">管理者</button>
+      </div>
+    </header>
 
-      <section class="hero hero-two-col panel">
-        <div class="hero-left">
-          <p class="eyebrow">POPGO AI Tool Library</p>
-          <h1>AIツールを、<br>役割と使いどころで<br>選ぶ。</h1>
-          <p class="hero-summary">ChatGPT・Claude・Difyなど主要ツールの特性を業務別・目的別で整理。何に・いつ使うかを横並びで比較し、提案時のツール選定にも活用できます。</p>
-          <div class="hero-actions">
-            <a class="ghost-link" href="#filters">カテゴリで絞り込む</a>
-            <a class="ghost-link" href="#cards">ツールを見る</a>
+    <section class="hero hero-two-col hero-tools panel">
+      <div class="hero-left">
+        <h1>ツールの名前より、<br>仕事の流れで選ぶ。</h1>
+        <p class="hero-summary">POPGOが実務で使うAIツールを、役割と向いている場面で整理した比較ライブラリです。ツール自慢ではなく、業務にどう組み込むかを判断する見取り図として使えます。</p>
+        <div class="hero-actions">
+          <a class="ghost-link" href="#featured-stacks">組み合わせを見る</a>
+          <a class="ghost-link" href="#filters">全ツールから探す</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-tech-badge">
+          <span class="tech-badge-dot"></span>
+          <span>Tool Selection with Workflow First</span>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <span class="hero-stat-number" data-stat="tools-count">-</span>
+            <span class="hero-stat-label">掲載ツール</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number" data-stat="tool-categories-count">-</span>
+            <span class="hero-stat-label">ツールカテゴリ</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number" data-stat="linked-usecases-count">-</span>
+            <span class="hero-stat-label">対応ユースケース</span>
           </div>
         </div>
-        <div class="hero-right">
-          <div class="hero-stats">
-            <div class="hero-stat-item">
-              <span class="hero-stat-number">14</span>
-              <span class="hero-stat-label">ツール掲載</span>
-            </div>
-            <div class="hero-stat-item">
-              <span class="hero-stat-number">4</span>
-              <span class="hero-stat-label">カテゴリ</span>
-            </div>
-            <div class="hero-stat-item">
-              <span class="hero-stat-number">42</span>
-              <span class="hero-stat-label">連携ユースケース</span>
-            </div>
+      </div>
+    </section>
+
+    <section class="panel mission-band">
+      <div class="section-intro">
+        <p class="section-label">選定の考え方</p>
+        <h2>強いツールを入れるより、続く運用を作る。</h2>
+        <p class="section-summary">POPGOでは、AIツールを単体で評価しません。壁打ち、実装、自動化、通知、運用までつながるかを見て、仕事の流れに沿って組み合わせます。</p>
+      </div>
+      <div class="principle-grid">
+        <article class="principle-card">
+          <h3>まず仕事から逆算する</h3>
+          <p>営業、会議、経営、採用など、どの業務のどこが詰まっているかを先に言語化します。</p>
+        </article>
+        <article class="principle-card">
+          <h3>単体最適で終わらせない</h3>
+          <p>対話AI、エージェント、ワークフロー、ナレッジ基盤をどうつなぐかまで見ます。</p>
+        </article>
+        <article class="principle-card">
+          <h3>現場で回る負荷に揃える</h3>
+          <p>担当者が毎週触れるか、権限や共有の面倒が増えすぎないかも含めて判断します。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel stack-section" id="featured-stacks">
+      <div class="section-intro">
+        <p class="section-label">よく使う組み合わせ</p>
+        <h2>POPGOが実務でよく組む、3つの型。</h2>
+        <p class="section-summary">ツールは単体よりも組み合わせた時に効きます。よく使う型を先に押さえておくと、導入相談や社内選定の解像度が上がります。</p>
+      </div>
+      <div class="stack-grid">
+        <article class="stack-card">
+          <p class="stack-card-label">壁打ち / 構成整理</p>
+          <h3>ChatGPT + Claude + Gemini</h3>
+          <p>初速の壁打ち、長文整理、Google運用の延長を分けて使い、考える仕事のスピードを上げる基本セットです。</p>
+          <div class="stack-card-tags">
+            <span>壁打ち</span>
+            <span>長文整理</span>
+            <span>Google連携</span>
           </div>
-          <div class="hero-tech-badge">
-            <span class="tech-badge-dot"></span>
-            <span>AI Consulting by POPGO</span>
+        </article>
+        <article class="stack-card">
+          <p class="stack-card-label">実装 / 自動化</p>
+          <h3>Claude Code + Codex + Dify + COWORK</h3>
+          <p>ローカル実装、試行回数、ノーコードのワークフロー化まで分担し、現場で動く導線を作る組み合わせです。</p>
+          <div class="stack-card-tags">
+            <span>実装</span>
+            <span>Bot化</span>
+            <span>業務導線</span>
           </div>
-        </div>
-      </section>
-
-      <section class="panel control-surface" id="filters">
-        <div class="control-intro">
-          <div>
-            <p class="section-label">Find Tools</p>
-            <h2>用途と得意領域で、使う道具を選ぶ。</h2>
+        </article>
+        <article class="stack-card">
+          <p class="stack-card-label">調査 / 裏取り</p>
+          <h3>Perplexity + Genspark + NotebookLM + Manus</h3>
+          <p>外部情報の探索、要約、資料内の引用管理、定期巡回を分けて使い、リサーチの精度と継続性を上げます。</p>
+          <div class="stack-card-tags">
+            <span>ファクト確認</span>
+            <span>要点整理</span>
+            <span>定期監視</span>
           </div>
-          <div class="control-actions">
-            <button class="ghost-button" id="open-tag-manager" type="button">
-              既存タグを編集
-            </button>
-            <button class="text-button" id="clear-all" type="button">
-              条件をクリア
-            </button>
-          </div>
+        </article>
+      </div>
+      <p class="site-note">提案では「何を組み合わせるか」の説明に。社内では「何を残し、何を標準にするか」の整理に使えるページを目指しています。</p>
+    </section>
+
+    <section class="panel control-surface" id="filters">
+      <div class="control-intro">
+        <div>
+          <p class="section-label">全ツールを探す</p>
+          <h2>役割、得意なこと、向いている場面から選ぶ。</h2>
         </div>
-
-        <div class="search-wrap">
-          <label class="sr-only" for="search-input">ツール検索</label>
-          <input
-            id="search-input"
-            type="search"
-            placeholder="Claude Code、Dify、壁打ち、実装 などで検索"
-            autocomplete="off"
-          />
-        </div>
-
-        <div class="filter-groups" id="filter-groups"></div>
-
-        <div class="results-toolbar">
-          <p id="results-summary">読み込み中...</p>
-          <div class="active-summary" id="active-summary"></div>
-        </div>
-      </section>
-
-      <main id="cards">
-        <div class="cards-grid" id="usecase-grid" aria-live="polite"></div>
-
-        <section class="panel empty-state" id="empty-state" hidden>
-          <p class="section-label">No Match</p>
-          <h2>該当ツールが見つかりません。</h2>
-          <p>検索語を短くするか、タグをいくつか外してください。</p>
-          <button class="primary-button" id="empty-reset" type="button">
-            条件をリセット
+        <div class="control-actions">
+          <button class="ghost-button" id="open-tag-manager" type="button" hidden>
+            既存タグを編集
           </button>
-        </section>
+          <button class="text-button" id="clear-all" type="button">
+            条件をクリア
+          </button>
+        </div>
+      </div>
 
-        <section class="panel loading-state" id="error-state" hidden>
-          <p class="section-label">Load Error</p>
-          <h2>ツール一覧データの読み込みに失敗しました。</h2>
-          <p>`data/tools.json` または `data/tools.inline.js` を確認してください。</p>
-        </section>
-      </main>
-    </div>
+      <div class="search-wrap">
+        <label class="sr-only" for="search-input">ツール検索</label>
+        <input id="search-input" type="search" placeholder="Claude Code、Dify、壁打ち、実装 などで検索" autocomplete="off" />
+      </div>
 
-    <div class="modal-root" id="modal-root" hidden>
-      <div class="modal-backdrop" data-close-modal="true"></div>
-      <section class="modal-panel" id="modal-panel" aria-modal="true" role="dialog"></section>
-    </div>
-  </body>
+      <div class="filter-groups" id="filter-groups"></div>
+
+      <div class="results-toolbar">
+        <p id="results-summary">読み込み中...</p>
+        <div class="active-summary" id="active-summary"></div>
+      </div>
+    </section>
+
+    <main id="cards">
+      <div class="cards-grid" id="usecase-grid" aria-live="polite"></div>
+
+      <section class="panel empty-state" id="empty-state" hidden>
+        <p class="section-label">該当なし</p>
+        <h2>該当ツールが見つかりません。</h2>
+        <p>検索語を短くするか、タグをいくつか外してください。</p>
+        <button class="primary-button" id="empty-reset" type="button">
+          条件をリセット
+        </button>
+      </section>
+
+      <section class="panel loading-state" id="error-state" hidden>
+        <p class="section-label">読込エラー</p>
+        <h2>ツール一覧データの読み込みに失敗しました。</h2>
+        <p>`data/tools.json` または `data/tools.inline.js` を確認してください。</p>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-root" id="modal-root" hidden>
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <section class="modal-panel" id="modal-panel" aria-modal="true" role="dialog"></section>
+  </div>
+</body>
+
 </html>
